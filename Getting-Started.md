@@ -14,15 +14,30 @@ yarn install;
 ```
 ## Build Saka
 ### Chrome
-```bash
-yarn run build:chrome;
-# or if you want to generate an optimized production build
-yarn run build:chrome:prod;
-```
+1. Run the following commands in your terminal to clone and build Saka. An extension you can run will be generated in the `dist` directory.
+    ```bash
+    yarn run build:chrome;
+    # or if you want to generate an optimized production build
+    yarn run build:chrome:prod;
+    ```
+2. Navigate to `chrome://extensions`
+3. Enable developer mode and click `Load Unpacked Extension`
+4. Select the `dist` directory, and 🚀.
+5. Refresh existing tabs to load Saka into them
+
 
 ### Firefox
-```bash
-yarn run build:firefox;
-# or if you want to generate an optimized production build
-yarn run build:firefox:prod;
-```
+1. Run the following commands in your terminal to clone and build Saka. An extension you can run will be generated in the `dist` directory. 
+    ```bash
+    yarn run build:firefox;
+    # or if you want to generate an optimized production build
+    yarn run build:firefox:prod;
+    ```
+2. Navigate to `about:debugging`
+3. Enable add-on debugging and click `Load Temporary Add-on`
+4. Select any file within the `dist` directory, and 🚀.
+5. Firefox will load Saka automatically into all valid existing tabs
+
+
+
+
