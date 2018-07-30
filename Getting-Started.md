@@ -38,6 +38,7 @@ yarn install;
 4. Select any file within the `dist` directory, and 🚀.
 5. Firefox will load Saka automatically into all valid existing tabs
 
-
+## Running Tests
+We use Karma, Jasmine and Headless Chrome (you just need to install normal Chrome and Karma will take care of the rest). To run the tests simply run `yarn test` in your terminal from the root directory of the project and the tests should run.
 
 
