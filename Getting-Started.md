@@ -7,6 +7,7 @@
     * Integration with ESLint ([VSCode Plugin](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint))
 
 ## Download Saka
+Run the following commands in your terminal to clone Saka:
 ```bash
 git clone https://github.com/lusakasa/saka.git;
 cd saka;
@@ -14,7 +15,7 @@ yarn install;
 ```
 ## Build Saka
 ### Chrome
-1. Run the following commands in your terminal to clone and build Saka. An extension you can run will be generated in the `dist` directory.
+1. Run the following commands in your terminal to build Saka. An extension you can run will be generated in the `dist` directory.
     ```bash
     yarn run build:chrome;
     # or if you want to generate an optimized production build
