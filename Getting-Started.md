@@ -28,7 +28,7 @@ yarn install;
 
 
 ### Firefox
-1. Run the following commands in your terminal to clone and build Saka. An extension you can run will be generated in the `dist` directory. 
+1. Run the following commands in your terminal to build Saka. An extension you can run will be generated in the `dist` directory. 
     ```bash
     yarn run build:firefox;
     # or if you want to generate an optimized production build
