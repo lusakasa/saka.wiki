@@ -42,4 +42,10 @@ yarn install;
 ## Running Tests
 We use Karma, Jasmine and Headless Chrome (you just need to install normal Chrome and Karma will take care of the rest) to test Saka. To run the tests run `yarn test` in your terminal from the root directory of the project and the tests should run.
 
+We use Jest and the dom-testing-library to test Saka. To run the tests you can simply run `yarn test` in your terminal and you should see Jest output something like this:
 
+![Jest successfully ran](http://i.imgur.com/t4Nui51.png)
+
+Most of the time you want Jest to automatically run whenever there are changes to any of the code or tests. To do this run `yarn test:watch` in your terminal and Jest should automatically run when there are changes.
+
+![Jest running in watch mode](http://i.imgur.com/HxssEfN.png)
