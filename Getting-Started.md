@@ -40,7 +40,7 @@ yarn install;
 5. Firefox will load Saka automatically into all valid existing tabs
 
 ## Running Tests
-We use Jest and the dom-testing-library to test Saka. To run the tests you can simply run `yarn test` in your terminal and you should see Jest output something like this:
+We use [Jest](https://jestjs.io/) and the [dom-testing-library](https://twitter.com/kentcdodds/status/982252230613938177) to test Saka. To run the tests you can simply run `yarn test` in your terminal and you should see Jest output something like this:
 
 ![Jest successfully ran](http://i.imgur.com/t4Nui51.png)
 
